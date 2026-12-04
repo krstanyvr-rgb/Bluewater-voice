@@ -1,0 +1,5 @@
+{ "pictures": [
+ { "name": "sign-old-town", "seed": 21, "prompt": "watercolor storybook illustration of a quiet old town main street at dawn in the 1950s, low brick shop buildings on both sides receding to the horizon, pale peach and blue sky, soft morning fog, empty cobblestone road in the lower third, gentle muted colours, hand painted texture, no people" },
+ { "name": "sign-mid-city", "seed": 22, "prompt": "watercolor storybook illustration of the same main street in the 1980s at golden hour, taller buildings behind the old shops, power lines, warm orange sky, empty asphalt road in the lower third, gentle muted colours, hand painted texture, no people" },
+ { "name": "sign-new-city", "seed": 23, "prompt": "watercolor storybook illustration of a modern city street at night, glass towers with small lit windows behind low old shops, deep blue sky with soft snow falling, empty wet road in the lower third reflecting lights, gentle muted colours, hand painted texture, no people" }
+] }
