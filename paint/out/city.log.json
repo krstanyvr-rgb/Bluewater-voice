@@ -1,0 +1,20 @@
+[
+ {
+  "name": "city-below",
+  "model": "SSD-1B",
+  "seconds": 223,
+  "size": [
+   768,
+   1344
+  ]
+ },
+ {
+  "name": "city-above",
+  "model": "SSD-1B",
+  "seconds": 221,
+  "size": [
+   768,
+   1344
+  ]
+ }
+]
