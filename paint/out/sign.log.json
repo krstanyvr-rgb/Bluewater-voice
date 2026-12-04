@@ -1,0 +1,29 @@
+[
+ {
+  "name": "sign-old-town",
+  "model": "SSD-1B",
+  "seconds": 398,
+  "size": [
+   768,
+   1344
+  ]
+ },
+ {
+  "name": "sign-mid-city",
+  "model": "SSD-1B",
+  "seconds": 394,
+  "size": [
+   768,
+   1344
+  ]
+ },
+ {
+  "name": "sign-new-city",
+  "model": "SSD-1B",
+  "seconds": 396,
+  "size": [
+   768,
+   1344
+  ]
+ }
+]
