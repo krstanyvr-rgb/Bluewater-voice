@@ -1,0 +1,4 @@
+{ "pictures": [
+ { "name": "city-below", "seed": 31, "prompt": "architectural cutaway cross section of a vast glowing underground city inside a cavern, many tiers of tiny warm lit restaurants, bakeries and shops with lanterns, stone bridges and staircases, golden light, sense of wonder, detailed storybook illustration, gouache" },
+ { "name": "city-above", "seed": 32, "prompt": "flat side view of a dull ordinary city street on a grey rainy day, plain concrete buildings with closed shutters, wet sidewalk, overcast sky, muted grey blue colours, storybook illustration, gouache, empty street" }
+] }
