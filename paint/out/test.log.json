@@ -1,0 +1,20 @@
+[
+ {
+  "name": "test-night-town",
+  "model": "SSD-1B",
+  "seconds": 196,
+  "size": [
+   768,
+   1344
+  ]
+ },
+ {
+  "name": "test-studio-rock",
+  "model": "SSD-1B",
+  "seconds": 196,
+  "size": [
+   768,
+   1344
+  ]
+ }
+]
