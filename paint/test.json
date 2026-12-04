@@ -1,0 +1,4 @@
+{ "pictures": [
+ { "name": "test-night-town", "seed": 7, "prompt": "miniature town at night seen from above, tilt shift photography, one small shop window glowing warm amber, deep blue moonlight, fog, cinematic, highly detailed diorama" },
+ { "name": "test-studio-rock", "seed": 11, "prompt": "luxury product photography of a single grey stone on a black glossy pedestal, dramatic rim light, black studio background, elegant, minimal, 85mm lens" }
+] }
